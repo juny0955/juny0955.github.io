@@ -26,7 +26,7 @@ description: >- # used by seo meta and the atom feed
 url: "https://juny0955.github.io"
 
 github:
-  username: juny0966 # change to your GitHub username
+  username: juny0955 # change to your GitHub username
 
 #twitter:
 #  username: twitter_username # change to your Twitter username
@@ -47,7 +47,7 @@ social:
 
 # Site Verification Settings
 webmaster_verifications:
-  google: # fill in your Google verification code
+  google: vMAZMV51xzVb1PYoonV_SVOEnHij4LLiBihdkVXZiE0
   bing: # fill in your Bing verification code
   alexa: # fill in your Alexa verification code
   yandex: # fill in your Yandex verification code
