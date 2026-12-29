@@ -1,6 +1,6 @@
 ---
 title: Spring Framework의 SessionDisconnectEvent는 왜 중복 발행 오픈소스 기여
-date: 2026-12-28 15:00:00
+date: 2026-12-28 15:00:00 +0900
 categories: [Open Source, Spring Framework]
 tags: [java, spring, websocket, stomp, opensource]
 mermaid: true
