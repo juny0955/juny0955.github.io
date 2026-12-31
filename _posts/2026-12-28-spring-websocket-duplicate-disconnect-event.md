@@ -1,5 +1,5 @@
 ---
-title: Spring Framework의 SessionDisconnectEvent는 왜 중복 발행 오픈소스 기여
+title: SessionDisconnectEvent는 왜 여러 번 발행될까? Spring 오픈소스 기여기
 date: 2026-12-28 15:00:00 +0900
 categories: [Open Source, Spring Framework]
 tags: [java, spring, websocket, stomp, opensource]
